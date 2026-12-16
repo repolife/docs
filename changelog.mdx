@@ -4,6 +4,166 @@ description: "Recent Seed Scroll product updates."
 ---
 
 {/* ============================================================================
+   DRAFT — NOT PUBLISHED. Generated for social-bible-app-v1.30.0; rewrite it, then delete this block.
+
+   Everything below is inside an MDX comment, so none of it renders. That is on
+   purpose: this is raw material, not copy. The entries are Conventional Commit
+   subjects written for developers. The page around them is prose written for
+   readers — full sentences, saying what a person can now do. Do not paste these
+   through.
+
+   To finish it:
+     1. Check the date range below is the one you want.
+     2. Rewrite the entries you would tell a reader about as prose, under the
+        Added / Improved / Fixed headings, matching the sections beneath.
+     3. Drop anything internal — most refactors, most CI, anything a reader
+        cannot see.
+     4. Move the finished section above this block and delete the block.
+
+   Source: https://github.com/repolife/social-bible-app/compare/social-bible-app-v1.29.1...social-bible-app-v1.30.0
+   ============================================================================ */}
+
+{/*
+## November 17–December 16, 2026
+
+### Added
+
+(45 raw entries — rewrite as prose)
+
+- companion: add deeper elder Live voices and wise-mentor vocal cadence — 6075928
+- companion: add Gemini Live ephemeral token and read-only tool proxy actions — 6d48a43
+- companion: add Gemini Live Voice (Beta) tab to Companion Lab — baab297
+- companion: add Live Voice waveform, tappable verse chips, and thread auto-save — 485f06b
+- companion: add mobile Bible Reader Companion button and passage-context polish — fabf471
+- companion: add native iOS and Android PCM audio transport for Live Voice — 32169d4
+- companion: add persistent companion_threads and companion_messages with RLS — 3867721
+- companion: add Pro/Family entitlement gate, AI-off check, and monthly Live Voice minute metering — 7769159
+- companion: add text Companion cost guardrails and Sonnet 5.5 reader routing — fbf685d
+- companion: add verse-tap Ask Companion pill, fixed bottom composer with Live Voice trigger, and Voice dock — 8edac96
+- companion: add weekly Parashah/Haftarah lookup tool and OT-NT typological cross-reference support — 3f1df80
+- companion: allow admins to view full account runs in Saved Runs — 4c9f166
+- companion: default Live Voice to male Charon and enable all 12 Bible study tools — 9f5b3ee
+- companion: enable MCP account tools and proactive study/bookmark offers in Live Voice — e82085b
+- companion: land Gemini Live Voice (Beta) tab in Companion Lab on dev — 5337b19
+- companion: replace bottom-of-chapter ChapterGuideCard with ChapterCompanionCard — 1461a3a
+- companion: show full unredacted account runs to admins in Saved Runs — 9ec40bf
+- companion: split Reader Companion rollout flag from staging-only Companion Lab — 78acdcf
+- companion: split reader-facing CompanionScreen from Companion Lab and wire desktop rail — 97be95f
+- companion: support WEB, BSB, and private TS2009 in Companion and Live Voice — 331561d
+- companion: surface redacted private account run feedback for admins — cb24787
+- companion: weekly Parashah/Haftarah lookup & OT-NT typological cross-references — e416d82
+- discover: hide test profiles from people discovery (SEE-1400) — b673533
+- duo: immersive reading as an open book, page after page (SEE-1372) — 3d965f3
+- duo: open a chapter's notebook beside it, and close it to read both pages (SEE-1372) — bb15710
+- duo: page turn animation and percent of the book read (SEE-1372) — 9e06979
+- duo: text size steps in the left column (SEE-1372) — a5bb5dd
+- duo: turn the book's pages over at the fold (SEE-1372) — a338e8b
+- duo: write in a notebook beside the open book (SEE-1372) — 1ccea01
+- layout: reader tools on the left, study tabs in the status bar column (SEE-1372) — 6582afb
+- layout: search in the status bar column on a closed iPhone Duo (SEE-1372) — 531e2de
+- layout: search, compare, immersive down the left; translation stays top right (SEE-1372) — 7c31438
+- layout: study rail beside the reader on native wide screens (SEE-1372) — d1d296a
+- layout: tab rail on the left and a top inset floor on wide native screens (SEE-1372) — 6f6e2ea
+- layout: tabs in the side status bar column on a closed iPhone Duo (SEE-1372) — 02472d1
+- notifications: publish pushes name the study and preview it — 1c31903
+- reader: Compare puts the second translation in the study rail on wide native screens (SEE-1372) — 7583810
+- reader: immersive controls in the side status bar column (SEE-1372) — 093bb38
+- reader: immersive reading opens as a two-page spread on wide native screens (SEE-1372) — 242b69c
+- reader: tap a verse in book mode to open its study panel over the page (SEE-1589) — 7faaf04
+- site: an iPhone Duo page, in English and Spanish — af60168
+- whats-new: notes from a release_notes row, with revisions (SEE-1190) — de3f1cb
+- whats-new: notes from a release_notes row, with revisions; bundle stays the fallback (SEE-1190) — e478dd3
+- word-study: LBLA and NBLA word badges borrowed from RV1909 (SEE-1601) — eba44af
+- word-study: one Expand/Collapse control for Strong's and both lexicons (SEE-1407) — 0f68a78
+
+### Fixed
+
+(81 raw entries — rewrite as prose)
+
+- address CodeRabbit review on the SDK 58 upgrade (SEE-1372) — 051ae32
+- analytics: declare the chapter_companion paywall source — 622699e
+- audio: Android media keys and a cleared queue no longer skip passages (SEE-1372) — 318b1ab
+- auth: keep the reset request's spinner after a failed sign-in (SEE-1253) — c1f57ff
+- auth: log RevenueCat out when auth refuses a refresh after launch (SEE-1587) — 30679b1
+- auth: offer Forgot password when email sign-in fails (SEE-1253) — 9960a3f
+- cepher: correct five Cefer Biblia source slips on import (SEE-1068, SEE-1103) — ca04f9b
+- ci: deduplicate runs only by an unambiguous PR — aafbc5a
+- ci: trust the mounted checkout in the Playwright container — f1a9f07
+- companion-eval: use verse-aware regex matching for Isaiah 61:1-2 — 1e09c3e
+- companion-eval: use word/chapter boundaries for q52 Hebrew terms and q53 Acts 2 — 3d16f28
+- companion: address PR 1823 review feedback on sources, speech mode, and UTF-8 fallback — 746f17a
+- companion: cite OT quotation references and keep word notes on topic — c89e551
+- companion: compare daily quota timestamps by instant, log unexpected errors, and neutralize reset copy — e90a911
+- companion: defer initialQuestion during ask/load and persist activeContext — 0846c0d
+- companion: enforce TS2009 entitlement, fix Jest mock, and add coverage tests — 14c0181
+- companion: fail closed when TS2009 access callback is omitted and report dropped export rows — 46ad8f6
+- companion: harden iOS/Android AEC, playback generations, audio focus, and startup races — a059716
+- companion: harden iOS/RN Live Voice, lock voice to Algenib, and sync reader sources to mobile — a904ee6
+- companion: harden Live Voice session lifecycle, setupComplete gating, and mute stream-end — 351b410
+- companion: keep elapsed-time state updater pure in Live Voice timer — 02fbb39
+- companion: merge [#1783](https://github.com/repolife/social-bible-app/issues/1783) fixes, reset loadingThread on session change, and guard delete with activeThreadIdRef — ba43461
+- companion: normalize Hebrew portion titles, validate Torah verses, and retain cross-testament refs in export — 0915a6a
+- companion: pass open passage to desktop rail, release mic when hidden, and harden CompanionScreen lifecycle — 5897ed3
+- companion: register Companion screen in all reader-hosting stacks — c1abf3b
+- companion: report accurate Live Voice thread save status and fix source fixtures — 7d27f55
+- companion: reserve voice minutes atomically, fail closed on quota/AI-pref errors, and narrow 429 mapping — 3d93009
+- companion: send tool JSON schemas via parametersJsonSchema for Gemini Live — 19d5719
+- companion: serialize REST bidiGenerateContentSetup schema for auth_tokens — 7653b20
+- companion: share core biblical study rules across text and live voice — 4d3e1fa
+- companion: strip closed-to-AI study verse text and add Gemini Live privacy disclosures — 3cb65cc
+- companion: tighten voice quota floor, cross-month settle, and timer accuracy — b22296c
+- companion: trace biblical themes canonically (OT -&gt; NT) and balance disputed views — 07baa08
+- companion: trace biblical themes canonically from OT to NT and balance disputed views — 672bcf3
+- duo: closing Compare brings the rail back to the Bible (SEE-1372) — df4ffdf
+- duo: notebook paper reaches the edge of its ruled lines (SEE-1372) — 51e08d2
+- duo: page turns flip every time, and leaving the book keeps the writing (SEE-1372) — 864b169
+- duo: run the reader's header and footer to the fold (SEE-1372) — 2d36fda
+- duo: start the left column below the reader header (SEE-1372) — d9e80c1
+- duo: study rail fills its half and its screens keep their titles (SEE-1372) — aa6b976
+- duo: the walkthrough covers the whole window beside the study rail (SEE-1372) — 77a1aec
+- i18n: Compare, the book spread footer and the download line in Spanish — 277b540
+- notifications: a refresh stale from sign-out no longer swallows the next empty report (SEE-1560) — eb2156c
+- notifications: reset the empty report behind queued refreshes at sign-out (SEE-1560) — bdef5e2
+- notifications: suggested studies no longer run dry after one (SEE-1560) — d8fcf5b
+- offline: open on the stored account fast and keep owned editions listed (SEE-1587, SEE-1586) — 906a816
+- preserve reading-plan play controls and recover CI timing samples — 2850655
+- push: keep literal * and _ in previews, cap item titles — 7ae15bd
+- push: strip emphasis across soft breaks, cap actor names — 41c85c1
+- reader: a route-opened Strong's number clears the tapped word (SEE-1601) — a9d7c6e
+- reader: a second tap in a loading chapter waits on the same load (SEE-1589) — cb365c1
+- reader: bound startup database steps so a hang ends on Retry (SEE-1049, SEE-982) — be7a733
+- reader: bound startup pragmas and close handles opened too late (SEE-1049) — 7b11115
+- reader: clear stale book-tap state and mark tappable verses as buttons (SEE-1589) — 163b1c9
+- reader: drop a tapped verse whose move ends without its chapter (SEE-1589) — 8ae44f4
+- reader: immersive exit X clears a side status bar (SEE-1372) — 50fcb6f
+- reader: keep the reader's place per account (SEE-1504) — f404884
+- reader: keep the spread in place and drop unused pending verses on book taps (SEE-1589) — 0dc0485
+- reader: mounted flags reset on every mount so the study panel finishes loading (SEE-1372) — cda65c6
+- reader: reset the reader and study note mounted flags on every mount (SEE-1372) — 780690a
+- reader: show the chapter at once when Compare closes (SEE-1372) — f09fd2b
+- reader: stop auto-focusing translation picker search on open — a547f0f
+- reader: the rail's Compare pane ends level with the primary (SEE-1372) — a8df8a8
+- reader: the rail's Compare pane starts level with the primary too (SEE-1372) — e3f4889
+- reader: the spread's two pages split evenly at the fold (SEE-1372) — d878768
+- recording: start each recording's clock from zero (SEE-1372) — 6e06f5a
+- search: keep decomposed Spanish accents inside their word (SEE-922) — 377a54f
+- search: keep Spanish search terms whole and reach Spanish synonyms (SEE-922) — 59aebfd
+- site: Cepher editions logo opens the web app — 51dd1da
+- studies: prevent iOS double keyboard inset with KeyboardAwareSheetModal (SEE-1580) — 30afe62
+- studies: show a skeleton while Scripture loads (SEE-1585) — 4eb714f
+- tour: Android header spotlight one status bar too low (SEE-1598) — 0925b83
+- tour: find compare and immersive in the left column (SEE-1372) — 23ca603
+- tour: measure the Portal host instead of adding the status bar on Android (SEE-1598) — 401f801
+- web: drop the stale "five free translations" count (SEE-1547) — c176898
+- web: Spanish pages open the app in Spanish; roadmaps list Lockman as live (SEE-1547) — e11d612
+- whats-new: compare a row with the notes version seen (SEE-1190) — 0c41b9b
+- whats-new: compare a row with the notes version seen, not the app version (SEE-1190) — eae7f19
+- word-study: keep the lexicon mounted as the Strong's fold opens — 83bf08e
+- word-study: no English on LBLA and NBLA word cards (SEE-1601) — 5403fa1
+- word-study: phone lexicon citations tap through; web reveal shows the heading — 6d26e9f
+
+*/}
+{/* ============================================================================
    DRAFT — NOT PUBLISHED. Generated for social-bible-app-v1.27.0; rewrite it, then delete this block.
 
    Everything below is inside an MDX comment, so none of it renders. That is on
